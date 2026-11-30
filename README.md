@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#27](https://github.com/santoshyadavdev/monorepo-doctor/pull/27) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-2. 💪 Opened PR [#27](https://github.com/santoshyadavdev/monorepo-doctor/pull/27) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-3. 🎉 Merged PR [#26](https://github.com/santoshyadavdev/monorepo-doctor/pull/26) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-4. 💪 Opened PR [#26](https://github.com/santoshyadavdev/monorepo-doctor/pull/26) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-5. 🎉 Merged PR [#25](https://github.com/santoshyadavdev/monorepo-doctor/pull/25) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
+1. 🎉 Merged PR [#111](https://github.com/devs-who-run/devswhomove/pull/111) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+2. 🗣 Commented on [#111](https://github.com/devs-who-run/devswhomove/pull/111#issuecomment-7261825133) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+3. 💪 Opened PR [#111](https://github.com/devs-who-run/devswhomove/pull/111) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+4. 🎉 Merged PR [#110](https://github.com/devs-who-run/devswhomove/pull/110) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+5. 💪 Opened PR [#110](https://github.com/devs-who-run/devswhomove/pull/110) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
