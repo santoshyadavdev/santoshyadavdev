@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#161](https://github.com/santoshyadavdev/portfolio/pull/161) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-2. 💪 Opened PR [#161](https://github.com/santoshyadavdev/portfolio/pull/161) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-3. 🎉 Merged PR [#117](https://github.com/devs-who-run/devswhomove/pull/117) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
-4. 💪 Opened PR [#117](https://github.com/devs-who-run/devswhomove/pull/117) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
-5. 🎉 Merged PR [#116](https://github.com/devs-who-run/devswhomove/pull/116) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+1. 💪 Opened PR [#8](https://github.com/santoshyadavdev/ng-center/pull/8) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+2. 💪 Opened PR [#7](https://github.com/santoshyadavdev/ng-center/pull/7) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+3. 💪 Opened PR [#6](https://github.com/santoshyadavdev/ng-center/pull/6) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+4. 🗣 Commented on [#526](https://github.com/pangular-inspector/devtools/pull/526#issuecomment-7570206376) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
+5. 💪 Opened PR [#5](https://github.com/santoshyadavdev/ng-center/pull/5) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
