@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5](https://github.com/santoshyadavdev/ng-center/pull/5#issuecomment-7605164200) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
-2. 🎉 Merged PR [#4](https://github.com/santoshyadavdev/ng-center/pull/4) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
-3. 🗣 Commented on [#6036](https://github.com/statelyai/xstate/pull/6036#issuecomment-7604656174) in [statelyai/xstate](https://github.com/statelyai/xstate)
-4. 🎉 Merged PR [#3](https://github.com/santoshyadavdev/ng-center/pull/3) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
-5. 🗣 Commented on [#6036](https://github.com/statelyai/xstate/pull/6036#issuecomment-7570961733) in [statelyai/xstate](https://github.com/statelyai/xstate)
+1. 🎉 Merged PR [#9](https://github.com/santoshyadavdev/ng-center/pull/9) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+2. 💪 Opened PR [#9](https://github.com/santoshyadavdev/ng-center/pull/9) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+3. 🎉 Merged PR [#8](https://github.com/santoshyadavdev/ng-center/pull/8) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+4. 🎉 Merged PR [#7](https://github.com/santoshyadavdev/ng-center/pull/7) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
+5. 🎉 Merged PR [#6](https://github.com/santoshyadavdev/ng-center/pull/6) in [santoshyadavdev/ng-center](https://github.com/santoshyadavdev/ng-center)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
