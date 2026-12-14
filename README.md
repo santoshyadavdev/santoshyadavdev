@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/santoshyadavdev/askright/pull/16) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-2. 🎉 Merged PR [#31](https://github.com/santoshyadavdev/monorepo-doctor/pull/31) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-3. 💪 Opened PR [#31](https://github.com/santoshyadavdev/monorepo-doctor/pull/31) in [santoshyadavdev/monorepo-doctor](https://github.com/santoshyadavdev/monorepo-doctor)
-4. 💪 Opened PR [#16](https://github.com/santoshyadavdev/askright/pull/16) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-5. 🎉 Merged PR [#15](https://github.com/santoshyadavdev/askright/pull/15) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+1. ❌ Closed PR [#478](https://github.com/andreafrancia/trash-cli/pull/478) in [andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
+2. ❌ Closed PR [#1](https://github.com/santoshyadavdev/trash-cli/pull/1) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
+3. 🗣 Commented on [#1](https://github.com/santoshyadavdev/trash-cli/pull/1#issuecomment-7670679301) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
+4. 💪 Opened PR [#478](https://github.com/andreafrancia/trash-cli/pull/478) in [andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
+5. 💪 Opened PR [#1](https://github.com/santoshyadavdev/trash-cli/pull/1) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
