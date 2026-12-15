@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#478](https://github.com/andreafrancia/trash-cli/pull/478) in [andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
-2. ❌ Closed PR [#1](https://github.com/santoshyadavdev/trash-cli/pull/1) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
-3. 🗣 Commented on [#1](https://github.com/santoshyadavdev/trash-cli/pull/1#issuecomment-7670679301) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
-4. 💪 Opened PR [#478](https://github.com/andreafrancia/trash-cli/pull/478) in [andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
-5. 💪 Opened PR [#1](https://github.com/santoshyadavdev/trash-cli/pull/1) in [santoshyadavdev/trash-cli](https://github.com/santoshyadavdev/trash-cli)
+1. 🎉 Merged PR [#21](https://github.com/santoshyadavdev/askright/pull/21) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+2. 💪 Opened PR [#21](https://github.com/santoshyadavdev/askright/pull/21) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+3. 🎉 Merged PR [#20](https://github.com/santoshyadavdev/askright/pull/20) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+4. 💪 Opened PR [#20](https://github.com/santoshyadavdev/askright/pull/20) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+5. 🎉 Merged PR [#17](https://github.com/santoshyadavdev/askright/pull/17) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
