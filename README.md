@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21](https://github.com/santoshyadavdev/askright/pull/21) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-2. 💪 Opened PR [#21](https://github.com/santoshyadavdev/askright/pull/21) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-3. 🎉 Merged PR [#20](https://github.com/santoshyadavdev/askright/pull/20) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-4. 💪 Opened PR [#20](https://github.com/santoshyadavdev/askright/pull/20) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-5. 🎉 Merged PR [#17](https://github.com/santoshyadavdev/askright/pull/17) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+1. 🎉 Merged PR [#23](https://github.com/santoshyadavdev/askright/pull/23) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+2. 💪 Opened PR [#23](https://github.com/santoshyadavdev/askright/pull/23) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+3. 🎉 Merged PR [#163](https://github.com/santoshyadavdev/portfolio/pull/163) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
+4. 💪 Opened PR [#163](https://github.com/santoshyadavdev/portfolio/pull/163) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
+5. 🎉 Merged PR [#22](https://github.com/santoshyadavdev/askright/pull/22) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
