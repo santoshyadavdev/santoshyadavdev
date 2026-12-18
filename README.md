@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#530](https://github.com/pangular-inspector/devtools/pull/530) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
-2. 💪 Opened PR [#530](https://github.com/pangular-inspector/devtools/pull/530) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
-3. 🎉 Merged PR [#529](https://github.com/pangular-inspector/devtools/pull/529) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
-4. 💪 Opened PR [#529](https://github.com/pangular-inspector/devtools/pull/529) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
-5. 💪 Opened PR [#528](https://github.com/pangular-inspector/devtools/pull/528) in [pangular-inspector/devtools](https://github.com/pangular-inspector/devtools)
+1. 🎉 Merged PR [#31](https://github.com/santoshyadavdev/askright/pull/31) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+2. 💪 Opened PR [#31](https://github.com/santoshyadavdev/askright/pull/31) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+3. 🎉 Merged PR [#30](https://github.com/santoshyadavdev/askright/pull/30) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+4. 💪 Opened PR [#30](https://github.com/santoshyadavdev/askright/pull/30) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+5. 🎉 Merged PR [#28](https://github.com/santoshyadavdev/askright/pull/28) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
