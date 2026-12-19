@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#31](https://github.com/santoshyadavdev/askright/pull/31) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-2. 💪 Opened PR [#31](https://github.com/santoshyadavdev/askright/pull/31) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-3. 🎉 Merged PR [#30](https://github.com/santoshyadavdev/askright/pull/30) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-4. 💪 Opened PR [#30](https://github.com/santoshyadavdev/askright/pull/30) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
-5. 🎉 Merged PR [#28](https://github.com/santoshyadavdev/askright/pull/28) in [santoshyadavdev/askright](https://github.com/santoshyadavdev/askright)
+1. 🎉 Merged PR [#581](https://github.com/uiuniversal/ngu-carousel/pull/581) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+2. 💪 Opened PR [#581](https://github.com/uiuniversal/ngu-carousel/pull/581) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+3. 🎉 Merged PR [#580](https://github.com/uiuniversal/ngu-carousel/pull/580) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+4. 💪 Opened PR [#580](https://github.com/uiuniversal/ngu-carousel/pull/580) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+5. 🎉 Merged PR [#579](https://github.com/uiuniversal/ngu-carousel/pull/579) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
