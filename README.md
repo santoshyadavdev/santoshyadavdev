@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#171](https://github.com/santoshyadavdev/portfolio/pull/171) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-2. 💪 Opened PR [#171](https://github.com/santoshyadavdev/portfolio/pull/171) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-3. 🎉 Merged PR [#170](https://github.com/santoshyadavdev/portfolio/pull/170) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-4. 💪 Opened PR [#170](https://github.com/santoshyadavdev/portfolio/pull/170) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
-5. 🎉 Merged PR [#169](https://github.com/santoshyadavdev/portfolio/pull/169) in [santoshyadavdev/portfolio](https://github.com/santoshyadavdev/portfolio)
+1. 💪 Opened PR [#120](https://github.com/devs-who-run/devswhomove/pull/120) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+2. 🎉 Merged PR [#119](https://github.com/devs-who-run/devswhomove/pull/119) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+3. 💪 Opened PR [#119](https://github.com/devs-who-run/devswhomove/pull/119) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+4. 🎉 Merged PR [#588](https://github.com/uiuniversal/ngu-carousel/pull/588) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+5. 💪 Opened PR [#588](https://github.com/uiuniversal/ngu-carousel/pull/588) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
