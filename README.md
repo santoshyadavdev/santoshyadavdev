@@ -90,11 +90,11 @@
 
 # Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#590](https://github.com/uiuniversal/ngu-carousel/pull/590) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
-2. 🎉 Merged PR [#127](https://github.com/devs-who-run/devswhomove/pull/127) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
-3. 💪 Opened PR [#127](https://github.com/devs-who-run/devswhomove/pull/127) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
-4. 🎉 Merged PR [#126](https://github.com/devs-who-run/devswhomove/pull/126) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
-5. 💪 Opened PR [#126](https://github.com/devs-who-run/devswhomove/pull/126) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+1. 🎉 Merged PR [#590](https://github.com/uiuniversal/ngu-carousel/pull/590) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+2. 💪 Opened PR [#590](https://github.com/uiuniversal/ngu-carousel/pull/590) in [uiuniversal/ngu-carousel](https://github.com/uiuniversal/ngu-carousel)
+3. 🎉 Merged PR [#127](https://github.com/devs-who-run/devswhomove/pull/127) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+4. 💪 Opened PR [#127](https://github.com/devs-who-run/devswhomove/pull/127) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
+5. 🎉 Merged PR [#126](https://github.com/devs-who-run/devswhomove/pull/126) in [devs-who-run/devswhomove](https://github.com/devs-who-run/devswhomove)
 <!--END_SECTION:activity-->
 
 # Recent Youtube Videos
